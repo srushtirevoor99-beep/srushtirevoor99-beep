@@ -148,9 +148,9 @@ A load-balanced, auto-scaling web tier on AWS, built with Terraform modules and 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=srushtirevoor99-beep&show_icons=true&theme=tokyonight&hide_border=true" />
+<img src="https://github-stats-extended.vercel.app/api?username=srushtirevoor99-beep&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=srushtirevoor99-beep&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=srushtirevoor99-beep&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -160,7 +160,7 @@ A load-balanced, auto-scaling web tier on AWS, built with Terraform modules and 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=srushtirevoor99-beep&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=srushtirevoor99-beep&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -207,3 +207,4 @@ Docker
 CI/CD
    ↓
 Cloud Engineering
+```
