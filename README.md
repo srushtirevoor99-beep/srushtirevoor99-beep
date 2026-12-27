@@ -150,7 +150,15 @@ A load-balanced, auto-scaling web tier on AWS, built with Terraform modules and 
 
 <img src="https://github-stats-extended.vercel.app/api?username=srushtirevoor99-beep&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img src="https://streak-stats.demolab.com/?user=srushtirevoor99-beep&theme=tokyonight&hide_border=true" />
+</div>
+
+---
+
+## GitHub Streak & Contributions
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=srushtirevoor99-beep&theme=tokyonight&hide_border=true" alt="GitHub streak and total contributions" />
 
 </div>
 
